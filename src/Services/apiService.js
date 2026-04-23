@@ -13,7 +13,7 @@ export const fetchCharacters = async () => {
     const data = await response.json();
     return data.results; // Retornamos la lista de personajes
   } catch (error) {
-    // Propagamos el error para manejarlo en el componente (Ejercicio 2)
+  
     throw error;
   }
 };
